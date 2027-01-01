@@ -1,0 +1,81 @@
+{
+  "apps": {
+    "digital.boll.album": {
+      "build": 1,
+      "size": 28175830,
+      "certificate": "24d694c4b813f6bb15b9f6744d2f809f99168884869c59ab95799c76b912f23e",
+      "sha256": "9d909e353b575aaf2dab44482872327599a9d63b3ddfd52fcc081c8d0d7a8ca3",
+      "url": "https://github.com/Bolle1987/album/releases/download/v2027.01.01/album-2027.01.01.apk"
+    },
+    "digital.boll.audiobuch": {
+      "build": 1,
+      "size": 7944592,
+      "certificate": "323e00ba407e4ae2efc31dd9a6fa9b3cb3e49c4f1430c6fd508f31a3cd465605",
+      "sha256": "396f965875b4dabccc7befd014f7b34cd103b171a49e3ea103aa3b531c0f095b",
+      "url": "https://github.com/Bolle1987/audiobuch/releases/download/v2027.01.01/audiobuch-2027.01.01.apk"
+    },
+    "digital.boll.bxplorer": {
+      "build": 1,
+      "size": 10073649,
+      "certificate": "cb91e331f40ddeea7d4847c9f5cb135e9fdd427026c41b3f8456990335f07772",
+      "sha256": "ebebfa9228205acbaf9cba8f5d433273e435cc2f08315c98d64bee41f5beffe1",
+      "url": "https://github.com/Bolle1987/bxplorer/releases/download/v2027.01.01/bxplorer-2027.01.01.apk"
+    },
+    "digital.boll.bxplorer.remote": {
+      "build": 1,
+      "size": 4347381,
+      "certificate": "29961aadd585f45235e6a4780df049b86eab4debf03f73a4b5dc73915e29a449",
+      "sha256": "c622658a9204ed7340ef6aada7799268f73648ef502c9a0e9f0011141bbe1546",
+      "url": "https://github.com/Bolle1987/bxplorer.remote/releases/download/v0.99.0/bxplorer-remote-2027.01.01.apk"
+    },
+    "digital.boll.dokumente": {
+      "build": 1,
+      "size": 23676754,
+      "certificate": "698167f3b2116fd2424f00a3551da865952ce7d46df789fcaf5c20469e568249",
+      "sha256": "c78cf11d0cbb8f294e9ba162fa280045b1db96e83cb5ea1c8a6a8985cb009805",
+      "url": "https://github.com/Bolle1987/dokumente/releases/download/v2027.01.01/dokumente-2027.01.01.apk"
+    },
+    "digital.boll.kalender": {
+      "build": 1,
+      "size": 4323733,
+      "certificate": "715a43feb04734c9773c6209f0c5e477a6f73b7188be99ee30dcbff7bf986fc0",
+      "sha256": "37e6df3e64fd9a3a739affc6f3461216c2f5af53e376fd65ec0db9c9cf660607",
+      "url": "https://github.com/Bolle1987/kalender/releases/download/v2027.01.01/kalender-2027.01.01.apk"
+    },
+    "digital.boll.privatedns": {
+      "build": 1,
+      "size": 1951022,
+      "certificate": "c70fed556c82794e3e2bbd5917a774da20b6f7c1f595bb0ebf15ab6e82124107",
+      "sha256": "7ef84d7e09aed9603aa2fa8dce9b9c3af659e2fd36382d671de31d146a5ae088",
+      "url": "https://github.com/Bolle1987/privatedns/releases/download/v2027.01.01/privatedns-2027.01.01.apk"
+    },
+    "digital.boll.rechner": {
+      "build": 1,
+      "size": 9833247,
+      "certificate": "a49be36ebef9d146704e280030131f6eb9411716dc9556b78490e28a4e948f0d",
+      "sha256": "8fb87530f00b28098f5c590f54c0d63381d1b9bdcac5ae2894fa107aee84292b",
+      "url": "https://github.com/Bolle1987/rechner/releases/download/v2027.01.01/rechner-2027.01.01.apk"
+    },
+    "digital.boll.reisekasse": {
+      "build": 1,
+      "size": 4879236,
+      "certificate": "b7061cc42b6d6e5ad226248e12a64953fea10e6dbbed176aa847878d8495625b",
+      "sha256": "f13277c965dffa5df301598eb56d46cc2b6dbc1579235e6056243f26d5267bda",
+      "url": "https://github.com/Bolle1987/reisekasse/releases/download/v2027.01.01/reisekasse-2027.01.01.apk"
+    },
+    "digital.boll.updater": {
+      "build": 1,
+      "size": 355622,
+      "certificate": "b1bfdd65f7784c6534e3d2055ce37be8b8e10637f7513696827d6f800b65c27e",
+      "sha256": "5141a169d8f8b02bb903ecc0d487b2f3b74f99d2306c823b99b2f394457fb8d6",
+      "url": "https://github.com/Bolle1987/updater/releases/download/v2027.01.01/updater-2027.01.01.apk"
+    },
+    "digital.boll.zeitanker": {
+      "build": 1,
+      "size": 5585355,
+      "certificate": "372d66b3e1f0a0c2c7df86200de4f0f54ab856083094cda8de65bdfb7ce08809",
+      "sha256": "a3e7055323723cca5c02a8e85669115ec7d4f3e4101fdb14b64a3710eff53844",
+      "url": "https://github.com/Bolle1987/zeitanker/releases/download/v2027.01.01/zeitanker-2027.01.01.apk"
+    }
+  }
+}
